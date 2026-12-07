@@ -1,0 +1,36 @@
+.rsvp-trigger-wrap {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.rsvp-trigger-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  padding: 0.375rem 2rem;
+  font-size: 13px;
+  background-color: #2e4733;
+  color: #ffffff;
+  font-family: "Roboto", "Helvetica Neue", Helvetica, Arial, IndicFallback, sans-serif;
+  transition: transform 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.rsvp-trigger-btn:hover {
+  transform: scale(1.03);
+}
+
+.rsvp-trigger-label {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  min-height: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}

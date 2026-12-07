@@ -1,0 +1,115 @@
+.venue-outer {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+}
+
+.venue-list {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.venue-inner {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.venue-header-block {
+  position: relative;
+  text-align: center;
+}
+
+.venue-address {
+  white-space: pre-line;
+  margin: 0.75rem auto 0;
+  max-width: 250px;
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.625;
+  background-color: transparent;
+  color: #a9874e;
+  font-family: "Roboto", "Helvetica Neue", Helvetica, Arial, IndicFallback, sans-serif;
+}
+
+.venue-map-stack {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+.venue-map-iframe {
+  margin-top: 0.75rem;
+  height: 268px;
+  width: 100%;
+  max-width: 338px;
+  overflow: hidden;
+  border-radius: 15px;
+  border: 0;
+}
+
+.venue-directions-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  padding: 0.5rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  background-color: transparent;
+  color: #a9874e;
+  font-family: "Roboto", "Helvetica Neue", Helvetica, Arial, IndicFallback, sans-serif;
+  transition: transform 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.venue-directions-link:hover {
+  transform: scale(1.03);
+}
+
+.venue-directions-icon {
+  height: 1rem;
+  width: 1rem;
+  flex-shrink: 0;
+}
+
+.venue-goldline-divider {
+  margin-top: 12px;
+}
+
+@media (min-width: 768px) {
+  .venue-list {
+    gap: 36px;
+  }
+
+  .venue-address {
+    max-width: 440px;
+    font-size: 14px;
+  }
+
+  .venue-map-stack {
+    gap: 1.25rem;
+  }
+
+  .venue-map-iframe {
+    height: 380px;
+    max-width: 560px;
+  }
+
+  .venue-directions-link {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,90 @@
+.footer-section {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  padding-bottom: 22px;
+}
+
+.footer-thankyou {
+  white-space: pre-line;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  text-align: center;
+  font-size: 11px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #2e4733;
+  font-family: "Roboto", "Helvetica Neue", Helvetica, Arial, IndicFallback, sans-serif;
+}
+
+.footer-instagram-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-instagram-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 1rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(212, 172, 112, 0.75);
+  background-color: rgba(255, 255, 255, 0.65);
+  color: #2e4733;
+  font-size: 12px;
+  font-weight: 500;
+  font-family: "Roboto", "Helvetica Neue", Helvetica, Arial, IndicFallback, sans-serif;
+  transition: transform 150ms cubic-bezier(0.4, 0, 0.2, 1), background-color 150ms ease;
+}
+
+.footer-instagram-link:hover {
+  transform: scale(1.03);
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.footer-instagram-icon {
+  width: 14px;
+  height: 14px;
+  color: #a9874e;
+  flex-shrink: 0;
+}
+
+.footer-bottom-botanicals {
+  pointer-events: none;
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 0;
+  height: 0;
+}
+
+@media (min-width: 768px) {
+  .footer-section {
+    gap: 1.75rem;
+    padding-bottom: 30px;
+  }
+
+  .footer-thankyou {
+    font-size: 13px;
+    max-width: 560px;
+  }
+
+  .footer-instagram-link {
+    font-size: 13px;
+    padding: 0.45rem 1.15rem;
+  }
+
+  .footer-instagram-icon {
+    width: 15px;
+    height: 15px;
+  }
+}

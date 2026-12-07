@@ -1,0 +1,238 @@
+.ceremony-inner {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 30px 0.5rem;
+}
+
+.ceremony-parents-grid {
+  position: relative;
+  display: grid;
+  width: 100%;
+  grid-template-columns: 1fr auto 1fr;
+  grid-template-rows: repeat(4, auto);
+  justify-content: center;
+  column-gap: 14px;
+  row-gap: 3px;
+  text-align: center;
+  color: #2e4733;
+  font-family: "Baskerville", "Times New Roman", IndicFallback, serif;
+}
+
+.ceremony-parent-col {
+  grid-row: span 4;
+  display: grid;
+  grid-template-rows: subgrid;
+  min-width: 0;
+  justify-items: center;
+}
+
+.ceremony-parent-prefix {
+  font-size: 12px;
+  color: #a9874e;
+}
+
+.ceremony-parent-name {
+  font-size: 12px;
+  font-weight: 600;
+  color: #2e4733;
+  overflow-wrap: anywhere;
+}
+
+.ceremony-parent-address {
+  margin-top: 0.25rem;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+  font-size: 9px;
+  line-height: 1.25;
+  color: #a9874e;
+  font-family: "Roboto", "Helvetica Neue", Helvetica, Arial, IndicFallback, sans-serif;
+}
+
+.ceremony-parents-divider {
+  grid-row: span 4;
+  height: 50px;
+  width: 1px;
+  flex-shrink: 0;
+  align-self: center;
+  background-color: #a9874e;
+}
+
+.ceremony-announcement {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  text-align: center;
+  font-size: 16px;
+  text-transform: uppercase;
+  margin-left: auto;
+  margin-right: auto;
+  white-space: pre-line;
+  font-family: "Baskerville", "Times New Roman", IndicFallback, serif;
+  color: #a9874e;
+}
+
+.ceremony-couple-block {
+  position: relative;
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.75rem;
+}
+
+.ceremony-couple-name-wrap {
+  width: 80%;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 54px;
+  white-space: nowrap;
+  font-family: "Carattere", "The Nautigal", IndicFallback, cursive;
+  color: #2e4733;
+}
+
+.ceremony-role-label {
+  font-size: 10px;
+  text-transform: uppercase;
+  color: #a9874e;
+  font-family: "Uchen", "Baskerville", IndicFallback, serif;
+  letter-spacing: 0.14em;
+}
+
+.ceremony-ampersand {
+  font-size: 35px;
+  line-height: 1;
+  color: #2e4733;
+  font-family: "Ms Madi", "The Nautigal", IndicFallback, cursive;
+}
+
+.ceremony-details-block {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+  font-family: "Baskerville", "Times New Roman", IndicFallback, serif;
+}
+
+.ceremony-venue-text {
+  color: #a9874e;
+  font-family: "Baskerville", "Times New Roman", IndicFallback, serif;
+  white-space: pre-line;
+  font-weight: 400;
+  font-size: 16px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.ceremony-time-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  font-size: 12px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  min-width: max-content;
+  color: #2e4733;
+  font-family: "Times New Roman", IndicFallback, serif;
+}
+
+.ceremony-date-lockup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #2e4733;
+}
+
+.ceremony-date-day {
+  font-size: 57px;
+  line-height: 1;
+  font-family: "Baskerville", "Times New Roman", IndicFallback, serif;
+  color: #2e4733;
+}
+
+.ceremony-date-divider {
+  height: 46px;
+  width: 1px;
+  background-color: #2e4733;
+}
+
+.ceremony-date-month-year {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.25rem;
+  text-align: left;
+  font-size: 17px;
+  text-transform: uppercase;
+  font-family: "Times New Roman", IndicFallback, serif;
+  color: #2e4733;
+}
+
+@media (min-width: 768px) {
+  .ceremony-inner {
+    gap: 2rem;
+    padding: 2.5rem 1.5rem;
+  }
+
+  .ceremony-parent-prefix,
+  .ceremony-parent-name {
+    font-size: 14px;
+  }
+
+  .ceremony-parent-address {
+    font-size: 11px;
+  }
+
+  .ceremony-announcement {
+    font-size: 20px;
+    max-width: 560px;
+  }
+
+  .ceremony-couple-block {
+    gap: 1rem;
+  }
+
+  .ceremony-couple-name-wrap {
+    line-height: 62px;
+  }
+
+  .ceremony-role-label {
+    font-size: 12px;
+  }
+
+  .ceremony-ampersand {
+    font-size: 40px;
+  }
+
+  .ceremony-venue-text {
+    font-size: 20px;
+  }
+
+  .ceremony-time-row {
+    font-size: 14px;
+  }
+
+  .ceremony-date-day {
+    font-size: 62px;
+  }
+
+  .ceremony-date-month-year {
+    font-size: 19px;
+  }
+}

@@ -1,0 +1,118 @@
+export const THEME_IMAGES = {
+  paper: '/images/themes/jasmine-green/paper.webp',
+  frame: '/images/themes/jasmine-green/frame.webp',
+  goldheart: '/images/themes/jasmine-green/goldheart.webp',
+  goldline: '/images/themes/jasmine-green/goldline.webp',
+  goldheart3: '/images/themes/jasmine-green/goldheart3.webp',
+  goldline2: '/images/themes/jasmine-green/goldline2.webp',
+  flowerDecoration: '/images/themes/jasmine-green/flower-decoration.webp',
+  flower2: '/images/themes/jasmine-green/flower2.webp',
+  flower3: '/images/themes/jasmine-green/flower3.webp',
+  flower4: '/images/themes/jasmine-green/flower4.webp',
+  flower5: '/images/themes/jasmine-green/flower5.webp',
+  flower10: '/images/themes/jasmine-green/flower10.webp',
+  flower11: '/images/themes/jasmine-green/flower11.webp',
+  leaf: '/images/themes/jasmine-green/leaf.webp',
+  leaf1: '/images/themes/jasmine-green/leaf1.webp',
+  leaf2: '/images/themes/jasmine-green/leaf2.webp',
+  leaf3: '/images/themes/jasmine-green/leaf3.webp',
+  leaf4: '/images/themes/jasmine-green/leaf4.webp',
+  leaf5: '/images/themes/jasmine-green/leaf5.webp',
+  ribbon: '/images/themes/jasmine-green/ribbon.webp',
+  ribbon2: '/images/themes/jasmine-green/ribbon2.webp',
+  ribbon3: '/images/themes/jasmine-green/ribbon3.webp',
+  calendarHeart: '/images/themes/jasmine-green/calendar-heart.webp',
+};
+
+export const WEDDING_DATA = {
+  groomShortName: 'Yukesh',
+  brideShortName: 'Ankita',
+  groomFullName: 'Yukesh Gawate ',
+  brideFullName: 'Ankita Timande ',
+  envelopeDate: 'January 4, 2027',
+  envelopeGreeting: 'Cordially Invites',
+  envelopeOpenButton: 'Open',
+  eventHeading: 'WELCOME TO OUR WEDDING',
+  groomParents: {
+    prefix: 'Mr. & Mrs.',
+    father: 'Ratnakar Gawate ',
+    mother: 'Kalpana Gawate ',
+    address:
+      'Behind Garam Souji hotel, Juna pani chowk, Arvi Road, near ram mandir, wardha - 442001',
+  },
+  brideParents: {
+    prefix: 'Mr. & Mrs.',
+    father: 'Purushottam Timande ',
+    mother: 'Surekha Timande ',
+    address: 'Sai tulsi Apertment, Neral , Raigad - 410101',
+  },
+  announcement: 'WE JOYFULLY ANNOUNCE\nTHE WEDDING OF OUR CHILDREN',
+  ceremony: {
+    heading: 'CEREMONY INFO',
+    venueText:
+      'WEDDING CEREMONY AT \nMude Celebrations Banquet Hall & Lawn\nJuna pani chowk pimpri, bypass, Pipri, Maharashtra 442001',
+    time: 'AT 10:46 AM',
+    dayOfWeek: 'MONDAY',
+    day: '04',
+    month: 'JANUARY',
+    year: '2027',
+  },
+  galleryImages: [
+    { src: '/images/gallery/photo-1.jpg', alt: 'Wedding photo 1', lightboxAlt: 'Ảnh cưới 1' },
+    { src: '/images/gallery/photo-2.jpg', alt: 'Wedding photo 2', lightboxAlt: 'Ảnh cưới 2' },
+    { src: '/images/gallery/photo-3.jpg', alt: 'Wedding photo 3', lightboxAlt: 'Ảnh cưới 3' },
+    { src: '/images/gallery/photo-4.jpg', alt: 'Wedding photo 4', lightboxAlt: 'Ảnh cưới 4' },
+    { src: '/images/gallery/photo-5.jpg', alt: 'Wedding photo 5', lightboxAlt: 'Ảnh cưới 5' },
+  ],
+  reception: {
+    heading: 'WEDDING PROGRAMS',
+    haldiSubtitle: 'Haldi Ceremony:',
+    haldiTime: '5:00 PM',
+    haldiDayOfWeek: 'SUNDAY',
+    haldiDay: '03',
+    haldiMonth: 'JANUARY',
+    haldiYear: '2027',
+    weddingSubtitle: 'Wedding Ceremony:',
+    weddingTime: '10:46 AM',
+    weddingDayOfWeek: 'MONDAY',
+    weddingDay: '04',
+    weddingMonth: 'JANUARY',
+    weddingYear: '2027',
+    subtitle: 'Reception:',
+    time: '7:00 PM',
+    dayOfWeek: 'TUESDAY',
+    day: '05',
+    month: 'JANUARY',
+    year: '2027',
+    // January 4, 2027 10:46 Asia/Calcutta (IST, UTC+05:30)
+    targetIso: '2027-01-04T10:46:00+05:30',
+    calendarUrl:
+      "https://www.google.com/calendar/render?action=TEMPLATE&text=Yukesh%20Gawate%20%26%20Ankita%20Timande's%20Wedding&dates=20270104T051600Z/20270104T081600Z&ctz=Asia/Calcutta&details=Haldi%20Ceremony%3A%20January%203%2C%202027%20at%205%3A00%20PM%20(Pahade%20Celebration%20Lawn)%0AWedding%20Ceremony%3A%20January%204%2C%202027%20at%2010%3A46%20AM%20(Mude%20Celebrations%20Banquet%20Hall%20%26%20Lawn)%0AReception%3A%20January%205%2C%202027%20at%207%3A00%20PM%20(Pahade%20Celebration%20Lawn)&location=Mude%20Celebrations%20Banquet%20Hall%20%26%20Lawn%2C%20Juna%20Pani%20Chowk%2C%20Pimpri%2C%20Bypass%2C%20Pipri%2C%20Maharashtra%20442001",
+  },
+  venues: [
+    {
+      id: 'wedding',
+      heading: 'Wedding Venue',
+      address:
+        'MUDE CELEBRATIONS BANQUET HALL & LAWN\nJuna Pani Chowk, Pimpri, Bypass, Pipri, Maharashtra 442001',
+      mapEmbedUrl:
+        'https://maps.google.com/maps?q=Mude%20Celebrations%20Banquet%20Hall%20%26%20Lawn%2C%20Juna%20Pani%20Chowk%2C%20Pimpri%2C%20Bypass%2C%20Pipri%2C%20Maharashtra%20442001&t=&z=15&ie=UTF8&iwloc=&output=embed',
+      directionsUrl: 'https://maps.app.goo.gl/JFPmNLgKCJKVbRYA9',
+    },
+    {
+      id: 'reception',
+      heading: 'Reception & Haldi Venue',
+      address:
+        'PAHADE CELEBRATION LAWN\nJuna Pani Chowk, Joshi Layout, Bypass, Pipri, Maharashtra 442001',
+      mapEmbedUrl:
+        'https://maps.google.com/maps?q=PAHADE%20CELEBRATION%20LAWN%2C%20Juna%20Pani%20Chowk%2C%20Joshi%20Layout%2C%20Bypass%2C%20Pipri%2C%20Maharashtra%20442001&t=&z=15&ie=UTF8&iwloc=&output=embed',
+      directionsUrl: 'https://maps.app.goo.gl/teCK6RYR47SJt4Jr5',
+    },
+  ],
+  footer: {
+    thankYou: 'Your presence would be the greatest gift we could receive!',
+    instagramHandle: '@ay_chronicles_',
+    instagramUrl: 'https://www.instagram.com/ay_chronicles_?dmpr=Z29qczNqaTBsano2',
+  },
+  musicSrc: '/music/yt-f0778cd9-d23.mp3',
+};

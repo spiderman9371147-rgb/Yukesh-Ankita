@@ -1,0 +1,400 @@
+.reception-inner {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 30px 0.75rem;
+}
+
+.reception-body {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-align: center;
+  font-family: "Baskerville", "Times New Roman", IndicFallback, serif;
+  color: #2e4733;
+}
+
+.wedding-highlight-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  max-width: 308px;
+  padding: 14px 16px 16px;
+  border-radius: 12px;
+  border: 1.5px solid rgba(212, 172, 112, 0.75);
+  background-color: rgba(212, 172, 112, 0.12);
+  box-shadow: 0 2px 10px rgba(169, 135, 78, 0.12);
+}
+
+.reception-secondary-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+}
+
+.reception-subtitle {
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #a9874e;
+  font-family: "Baskerville", "Times New Roman", IndicFallback, serif;
+}
+
+.reception-subtitle--wedding {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #8f6b2f;
+}
+
+.reception-subtitle--secondary {
+  font-size: 13px;
+}
+
+.reception-time-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  font-size: 15px;
+  text-transform: uppercase;
+  font-weight: 600;
+  white-space: nowrap;
+  min-width: max-content;
+  color: #2e4733;
+  font-family: "Baskerville", "Times New Roman", IndicFallback, serif;
+}
+
+.reception-time-row--wedding {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.reception-time-row--secondary {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.reception-date-lockup {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #2e4733;
+  font-family: "Times New Roman", IndicFallback, serif;
+}
+
+.reception-date-day {
+  font-size: 57px;
+  line-height: 1;
+  color: #2e4733;
+  font-family: "Baskerville", "Times New Roman", IndicFallback, serif;
+}
+
+.reception-date-day--wedding {
+  font-size: 64px;
+  font-weight: 700;
+}
+
+.reception-date-day--secondary {
+  font-size: 42px;
+}
+
+.reception-date-divider {
+  height: 46px;
+  width: 1px;
+  background-color: #2e4733;
+}
+
+.reception-date-divider--wedding {
+  height: 52px;
+  width: 1.5px;
+}
+
+.reception-date-divider--secondary {
+  height: 36px;
+}
+
+.reception-date-month-year {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.25rem;
+  text-align: left;
+  font-size: 17px;
+  text-transform: uppercase;
+  color: #2e4733;
+  font-family: "Times New Roman", IndicFallback, serif;
+}
+
+.reception-date-month-year--wedding {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.reception-date-month-year--secondary {
+  font-size: 14px;
+}
+
+.reception-countdown-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.75rem;
+}
+
+.reception-countdown-heading {
+  font-size: 20px;
+  text-transform: uppercase;
+  color: #a9874e;
+  font-family: "Baskerville", "Times New Roman", IndicFallback, serif;
+}
+
+.reception-countdown-value {
+  text-align: center;
+  margin-top: 0.5rem;
+  font-size: 20px;
+  font-weight: 600;
+  color: #2e4733;
+  font-family: "Baskerville", "Times New Roman", IndicFallback, serif;
+}
+
+.reception-calendar-card {
+  margin-top: 0.25rem;
+  width: 100%;
+  max-width: 308px;
+  overflow: hidden;
+  border-radius: 10px;
+  padding: 0.25rem 0.75rem 0.75rem;
+  background-color: #2e4733;
+  color: #fdfaf6;
+}
+
+.reception-calendar-inner {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  color: #fdfaf6;
+}
+
+.reception-calendar-title {
+  text-align: center;
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+  font-weight: 700;
+  letter-spacing: 0.025em;
+  border-bottom-width: 1px;
+  border-bottom-color: color-mix(in srgb, #fdfaf6 27%, transparent);
+  font-size: 25px;
+  font-family: "The Nautigal", IndicFallback, cursive;
+  color: #fdfaf6;
+}
+
+.reception-calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  border-bottom-width: 2px;
+  border-bottom-color: #fdfaf6;
+}
+
+.reception-calendar-weekday {
+  text-align: center;
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+  font-size: 10px;
+  font-weight: 500;
+  opacity: 0.6;
+}
+
+.reception-calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  row-gap: 0.125rem;
+  padding: 0.5rem 0.25rem;
+}
+
+.reception-calendar-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+}
+
+.reception-calendar-day-num {
+  font-size: 12px;
+}
+
+.reception-calendar-heart-wrap {
+  position: relative;
+  width: 26px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.reception-calendar-heart-wrap--wedding {
+  width: 32px;
+  height: 29px;
+}
+
+.reception-calendar-heart-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.reception-calendar-heart-img--wedding {
+  filter: drop-shadow(0 0 6px rgba(212, 172, 112, 0.95));
+}
+
+.reception-calendar-heart-day {
+  position: relative;
+  z-index: 10;
+  font-size: 11px;
+  font-weight: 700;
+  color: #2e4733;
+}
+
+.reception-calendar-heart-day--wedding {
+  font-size: 12px;
+}
+
+.reception-add-calendar {
+  margin-top: 0.5rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: #2e4733;
+  font-family: "Times New Roman", IndicFallback, serif;
+  background: none;
+}
+
+@media (min-width: 768px) {
+  .reception-inner {
+    gap: 1.25rem;
+    padding: 2.5rem 1.5rem;
+  }
+
+  .reception-body {
+    gap: 1.25rem;
+  }
+
+  .wedding-highlight-box {
+    max-width: 380px;
+    padding: 18px 22px 20px;
+    gap: 10px;
+  }
+
+  .reception-subtitle {
+    font-size: 20px;
+  }
+
+  .reception-subtitle--wedding {
+    font-size: 21px;
+  }
+
+  .reception-subtitle--secondary {
+    font-size: 15px;
+  }
+
+  .reception-time-row {
+    font-size: 17px;
+  }
+
+  .reception-time-row--wedding {
+    font-size: 17px;
+  }
+
+  .reception-time-row--secondary {
+    font-size: 14px;
+  }
+
+  .reception-date-day {
+    font-size: 62px;
+  }
+
+  .reception-date-day--wedding {
+    font-size: 70px;
+  }
+
+  .reception-date-day--secondary {
+    font-size: 46px;
+  }
+
+  .reception-date-month-year {
+    font-size: 19px;
+  }
+
+  .reception-date-month-year--wedding {
+    font-size: 20px;
+  }
+
+  .reception-date-month-year--secondary {
+    font-size: 16px;
+  }
+
+  .reception-countdown-heading,
+  .reception-countdown-value {
+    font-size: 22px;
+  }
+
+  .reception-calendar-card {
+    max-width: 380px;
+  }
+
+  .reception-calendar-title {
+    font-size: 28px;
+  }
+
+  .reception-calendar-weekday {
+    font-size: 11px;
+  }
+
+  .reception-calendar-cell {
+    height: 34px;
+  }
+
+  .reception-calendar-day-num {
+    font-size: 13px;
+  }
+
+  .reception-calendar-heart-wrap {
+    width: 30px;
+    height: 28px;
+  }
+
+  .reception-calendar-heart-wrap--wedding {
+    width: 36px;
+    height: 33px;
+  }
+
+  .reception-calendar-heart-day {
+    font-size: 12px;
+  }
+
+  .reception-calendar-heart-day--wedding {
+    font-size: 13px;
+  }
+}
